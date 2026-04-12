@@ -1,12 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="index.css">
-    <title>Document</title>
+  <title>Movie Explorer</title>
+  <link rel="stylesheet" href="index.css">
 </head>
+
 <body>
-    
+
+  <h1>Movie Explorer 🎬</h1>
+
+  <input type="text" id="search" placeholder="Search movies...">
+
+  <select id="filterYear">
+    <option value="">All Years</option>
+    <option value="2023">2023</option>
+    <option value="2022">2022</option>
+    <option value="2021">2021</option>
+    <option value="2020">2020</option>
+  </select>
+
+  <select id="sort">
+    <option value="">Sort</option>
+    <option value="name">Name A-Z</option>
+    <option value="year">Year</option>
+  </select>
+
+  <div id="movies"></div>
+
+  <script src="index.js"></script>
+
 </body>
 </html>
